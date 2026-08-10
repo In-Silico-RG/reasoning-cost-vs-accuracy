@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: >-
+  Reasoning cost separates problem difficulty where accuracy saturates:
+  a pilot on two symmetry-enumeration chemistry problems
+message: If you use this dataset or these verification scripts, please cite it.
+type: dataset
+authors:
+  - family-names: Combariza
+    given-names: Aldo F.
+    orcid: "https://orcid.org/0000-0003-4837-7723"
+    affiliation: Universidad de Sucre, Sincelejo, Colombia
+repository-code: "https://github.com/In-Silico-RG/reasoning-cost-vs-accuracy"
+license: MIT
+date-released: "2026-08-10"
+keywords:
+  - large language models
+  - benchmark difficulty
+  - reasoning traces
+  - Burnside's lemma
+  - polymer stereochemistry
